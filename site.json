@@ -1,0 +1,59 @@
+{
+  "appName": "AI Family Maker",
+  "tagline": "",
+  "description": "",
+  "features": [
+    "Family and couple templates",
+    "Merge photos (2–6 people)",
+    "Then & Now",
+    "Restore and Enhance",
+    "Future Baby",
+    "Moment videos",
+    "Greeting cards",
+    "Special dates",
+    "Saved members",
+    "My Photos"
+  ],
+  "languages": [
+    "en"
+  ],
+  "companyName": "VIPRO AI",
+  "companyAddress": "",
+  "contactEmail": "jaanmengalj@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Analytics",
+    "Google Analytics",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "ai.photo.maker.generator.family",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": "vercel",
+  "images": [
+    { "file": "assets/img/screen-home.webp", "source": "design", "screen": "S-06-home", "usedFor": "Hero, Screenshots" },
+    { "file": "assets/img/screen-result.webp", "source": "design", "screen": "S-14-result", "usedFor": "Hero, Screenshots" },
+    { "file": "assets/img/screen-create.webp", "source": "design", "screen": "S-08-create-template", "usedFor": "Family and couple templates" },
+    { "file": "assets/img/screen-merge.webp", "source": "design", "screen": "S-09-merge-setup", "usedFor": "Merge photos" },
+    { "file": "assets/img/screen-then-now.webp", "source": "design", "screen": "S-15-then-now-result", "usedFor": "Then & Now" },
+    { "file": "assets/img/screen-restore.webp", "source": "design", "screen": "S-22-before-after-result", "usedFor": "Restore and Enhance" },
+    { "file": "assets/img/screen-future-baby.webp", "source": "design", "screen": "S-27-future-baby-setup", "usedFor": "Future Baby" },
+    { "file": "assets/img/screen-my-photos.webp", "source": "design", "screen": "S-16-my-photos", "usedFor": "Screenshots (My Photos)" },
+    { "file": "assets/img/screen-card.webp", "source": "design", "screen": "S-25-card-editor", "usedFor": "Screenshots (Greeting cards)" },
+    { "file": "assets/img/screen-dates.webp", "source": "design", "screen": "S-26-special-dates", "usedFor": "Screenshots (Special dates)" },
+    { "file": "assets/icon.svg", "source": "svg", "usedFor": "Logo, favicon" }
+  ]
+}
